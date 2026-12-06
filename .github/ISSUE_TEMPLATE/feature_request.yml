@@ -1,0 +1,40 @@
+name: Feature request
+description: Suggest a new feature or a change to a KKI system
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include real student, guardian or staff personal data (PDPL). Use [VERIFY] test data.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: App, module or page (for example KKI Services > Events)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or need
+      description: What is hard or missing today, and for whom (staff, guardians, students)?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: What should happen instead? Screenshots or sketches help.
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - Nice to have
+        - Important
+        - Urgent (blocks daily work)
+    validations:
+      required: true
