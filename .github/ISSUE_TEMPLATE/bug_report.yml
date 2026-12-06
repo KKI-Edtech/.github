@@ -1,0 +1,31 @@
+name: Bug report
+description: Something in a KKI system is not working as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include real student, guardian or staff data. Use [VERIFY] test data or describe the record by its type only."
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: App and page or module (e.g. KKI Services > Leave requests)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Steps to reproduce, what you expected and what you saw
+    validations:
+      required: true
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      options:
+        - Blocks work for many people
+        - Blocks one person or task
+        - Annoying but there is a workaround
+    validations:
+      required: true
